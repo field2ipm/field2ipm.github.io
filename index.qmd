@@ -28,4 +28,6 @@ This workshop will guide participants through the process of demographic census 
 
 If time permits, we will also cover advanced topics selected based on a pre-course survey of the participants. Potential advanced topics include: propagating uncertainty, density- and frequency-dependence, incorporating environmentally-driven vital rates, or multiple state variables.
 
+[Past workshop participants](alumni)
+
 ![](photos/hymenoxys-grandiflora.JPG){fig-alt="A yellow-flowered aster plant growing on a mountain ridge." fig-align="center" width="3in"}

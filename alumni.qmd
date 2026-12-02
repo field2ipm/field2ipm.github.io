@@ -1,0 +1,31 @@
+---
+title: "alumni"
+---
+
+# 2026
+
+## Participants:
+
+| Name | Institution | Career stage |
+|---------------------|----------------------------------------|-------------------------|
+| Kieran Althaus | University of Chicago | Ph.D. student |
+| Tom Anderson | Southern Illinois University, Edwardsville | Associate Professor |
+| Emily Cook | North Carolina State University | Postdoc |
+| Nick Dabagia | University of Arizona | Ph.D. student |
+| Sierra Hellwitz | University of California, Irvine | Ph.D. student |
+| Joey Jaros | Ohio State University | Ph.D. student |
+| Laura Lukens | Colorado State University | Ph.D. student |
+| Nicolas Rivas | Florida International University | Ph.D. student |
+| Alden Sears | North Carolina State University | Ph.D. student |
+| Diane Thomson | Claremont College | Professor |
+| Jake Trowbridge | Penn State University | Ph.D. student |
+
+## Guest presenters:
+
+- [Dr. Jennie Reithel](https://rmbl.org/staff/jennifer-reithel-phd/) (Science Director, Rocky Mountain Biological Laboratory)
+
+- [Emily Renkey](https://blumsteinlab.eeb.ucla.edu/who-we-are/) (University of California, Los Angeles)
+
+- [Dr. Diane Campbell](https://faculty.sites.uci.edu/campbelllab/) (University of California, Irvine)
+
+- [Dr. David Inouye](https://biology.umd.edu/people/david-inouye) (University of Maryland)
