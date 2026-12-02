@@ -35,32 +35,32 @@
     "text": "Diversity, Community, Health & Safety\n\n\n\n\n\n\nTipHow high is the elevation, and how should I prepare?\n\n\n\n\n\nGothic, CO sits at 9,600 ft (2900 m) above sea level. Most people coming from low elevation experience mild symptoms from the reduced availability of oxygen. Best practices include hydrating well and getting enough sleep before and immediately after arriving to high elevation. Consider reducing or avoiding caffeine and alcohol. Individuals who anticipate a harder time adjusting to elevation may consider ascending slowly by arriving to Denver a few days early before ascending to Gothic.\nThe CDC offers more detailed guidance to high elevation travel.\n\n\n\n\n\n\n\n\n\nTipHow remote/isolated is RMBL?\n\n\n\n\n\nThe nearest town is Mt. Crested Butte (4 mi / 6.5 km), and the nearest town with services (e.g., gas, pharmacy, grocery store, urgent care clinic) is Crested Butte (8 mi / 13 km). Both towns have emergency services.\nThe nearest hospital is located in Gunnison (~1h drive; 35 mi / 57 km).\n\n\n\n\n\n\n\n\n\nTipWhat is the communications/connectivity situation at RMBL?\n\n\n\n\n\nThere is little to no cell service at RMBL. The vast majority of buildings and major outdoor areas of campus are well-covered by a high-speed wifi network.\nLandline phones are located at several locations on campus and are available 24/7 for emergencies."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "IPMs: From field data collection to model construction and analysis",
-    "section": "",
-    "text": "TipUpdate\n\n\n\n(13 August 2026) Thank you all for a great inaugural course. We look forward to offering the course again in summer 2027.\nParticipants in this workshop will learn how to build, parameterize, and analyze Integral Projection Models (IPM) for studying population dynamics. This course will be taught at the Rocky Mountain Biological Laboratory in Gothic, Colorado, from August 10–12, 2026. The course will emphasize decision making across the entire workflow, from census design (outdoor field excursions to local demographic studies) through model construction and projection (indoor lectures and exercises)."
-  },
-  {
-    "objectID": "index.html#instructors",
-    "href": "index.html#instructors",
-    "title": "IPMs: From field data collection to model construction and analysis",
-    "section": "Instructors",
-    "text": "Instructors\n Will Petry, North Carolina State University\n Amy Iler, Chicago Botanic Garden & Northwestern University\n Paul CaraDonna, Chicago Botanic Garden & Northwestern University"
-  },
-  {
-    "objectID": "index.html#workshop-description",
-    "href": "index.html#workshop-description",
-    "title": "IPMs: From field data collection to model construction and analysis",
-    "section": "Workshop description",
-    "text": "Workshop description\nIntegral projection models (IPMs) enable the study of population dynamics in organisms with complex population structure and are widely used to answer ecological and evolutionary questions. Like matrix population models, IPMs break the life cycle down into intuitive, biologically meaningful rates of growth, survival, reproduction, and recruitment. Unlike matrix models, IPMs allow the state variable(s) that predict the demographic rates that compose the life cycle to be continuous (e.g., size, weight) or a combination of continuous and discrete variables (e.g., age, stage). The demographic vital rates that compose the life cycle are estimated using a series of regression analyses (e.g., linear models, LMMs, GLMMs).\nThis workshop will guide participants through the process of demographic census design and the construction and analysis of IPMs. The RMBL field station will enable outdoor, field-based discussions of how to tailor IPMs to the life cycle of the study organism and strategies to overcome common data collection pitfalls. Indoors, these lessons will be used to guide model construction choices, culminating in the construction and analysis of an IPM in R using the package ipmr. This course will provide an introduction to stage structured population modeling, instruction on how to build IPMs, and what you can do with IPMs once they are constructed (e.g., estimate population growth rate, calculate sensitivities and elasticities, and calculate stage-specific survival and reproduction).\nIf time permits, we will also cover advanced topics selected based on a pre-course survey of the participants. Potential advanced topics include: propagating uncertainty, density- and frequency-dependence, incorporating environmentally-driven vital rates, or multiple state variables."
-  },
-  {
     "objectID": "apply.html",
     "href": "apply.html",
     "title": "Apply",
     "section": "",
     "text": "ImportantApplication review begins\n\n\n\nApril 8, 2026\n\n\nTo apply, prepare the following items in a single pdf file, following this naming structure: [family name] [given name]_RMBL IPM workshop application.pdf.\n\nA max. two-page abbreviated CV\nA 1/2 page statement outlining how your research will benefit from this workshop or how it helps you achieve your career goals\n(graduate students and postdocs only) A max. one-page letter of support from your academic advisor at your home institution. If you would like to be considered for financial support, please include\n(if requesting financial support) The statement: “I request financial support for this workshop” along with your projected expenses (registration + travel) and a brief description of current and/or pending sources of financial support for your participation.\n\nFinally, if you will already be at the RMBL for the workshop dates, please also indicate this at the end of the ½ page statement.\nFor full consideration, send this file via email to Amy Iler (ailer@chicagobotanic.org) no later than April 8th, 2026, using the subject line “Application for RMBL IPM course”. If you are interested but think you need more time, please email Amy Iler. We aim to notify applicants of their workshop acceptance status by April 22nd, 2026, and if applicable, we will continue to review applications after this date until the course is full."
+  },
+  {
+    "objectID": "alumni.html",
+    "href": "alumni.html",
+    "title": "alumni",
+    "section": "",
+    "text": "Name\nInstitution\nCareer stage\n\n\n\n\nKieran Althaus\nUniversity of Chicago\nPh.D. student\n\n\nTom Anderson\nSouthern Illinois University, Edwardsville\nAssociate Professor\n\n\nEmily Cook\nNorth Carolina State University\nPostdoc\n\n\nNick Dabagia\nUniversity of Arizona\nPh.D. student\n\n\nSierra Hellwitz\nUniversity of California, Irvine\nPh.D. student\n\n\nJoey Jaros\nOhio State University\nPh.D. student\n\n\nLaura Lukens\nColorado State University\nPh.D. student\n\n\nNicolas Rivas\nFlorida International University\nPh.D. student\n\n\nAlden Sears\nNorth Carolina State University\nPh.D. student\n\n\nDiane Thomson\nClaremont College\nProfessor\n\n\nJake Trowbridge\nPenn State University\nPh.D. student\n\n\n\n\n\n\n\nDr. Jennie Reithel (Science Director, Rocky Mountain Biological Laboratory)\nEmily Renkey (University of California, Los Angeles)\nDr. Diane Campbell (University of California, Irvine)\nDr. David Inouye (University of Maryland)"
+  },
+  {
+    "objectID": "alumni.html#participants",
+    "href": "alumni.html#participants",
+    "title": "alumni",
+    "section": "",
+    "text": "Name\nInstitution\nCareer stage\n\n\n\n\nKieran Althaus\nUniversity of Chicago\nPh.D. student\n\n\nTom Anderson\nSouthern Illinois University, Edwardsville\nAssociate Professor\n\n\nEmily Cook\nNorth Carolina State University\nPostdoc\n\n\nNick Dabagia\nUniversity of Arizona\nPh.D. student\n\n\nSierra Hellwitz\nUniversity of California, Irvine\nPh.D. student\n\n\nJoey Jaros\nOhio State University\nPh.D. student\n\n\nLaura Lukens\nColorado State University\nPh.D. student\n\n\nNicolas Rivas\nFlorida International University\nPh.D. student\n\n\nAlden Sears\nNorth Carolina State University\nPh.D. student\n\n\nDiane Thomson\nClaremont College\nProfessor\n\n\nJake Trowbridge\nPenn State University\nPh.D. student"
+  },
+  {
+    "objectID": "alumni.html#guest-presenters",
+    "href": "alumni.html#guest-presenters",
+    "title": "alumni",
+    "section": "",
+    "text": "Dr. Jennie Reithel (Science Director, Rocky Mountain Biological Laboratory)\nEmily Renkey (University of California, Los Angeles)\nDr. Diane Campbell (University of California, Irvine)\nDr. David Inouye (University of Maryland)"
   },
   {
     "objectID": "schedule.html",
@@ -110,6 +110,27 @@
     "title": "Schedule",
     "section": "Thursday August 13: Departure Travel Day",
     "text": "Thursday August 13: Departure Travel Day\n\n\n\n\n\n\n\n4:30\nVan transportation to Bustang in Crested Butte\n\n\n5:15-11:10\nBustang to Denver Union Station\n\n\n11:30-\nRTD “A” line transit to Denver airport; departure flight"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "IPMs: From field data collection to model construction and analysis",
+    "section": "",
+    "text": "TipUpdate\n\n\n\n(13 August 2026) Thank you all for a great inaugural course. We look forward to offering the course again in summer 2027.\nParticipants in this workshop will learn how to build, parameterize, and analyze Integral Projection Models (IPM) for studying population dynamics. This course will be taught at the Rocky Mountain Biological Laboratory in Gothic, Colorado, from August 10–12, 2026. The course will emphasize decision making across the entire workflow, from census design (outdoor field excursions to local demographic studies) through model construction and projection (indoor lectures and exercises)."
+  },
+  {
+    "objectID": "index.html#instructors",
+    "href": "index.html#instructors",
+    "title": "IPMs: From field data collection to model construction and analysis",
+    "section": "Instructors",
+    "text": "Instructors\n Will Petry, North Carolina State University\n Amy Iler, Chicago Botanic Garden & Northwestern University\n Paul CaraDonna, Chicago Botanic Garden & Northwestern University"
+  },
+  {
+    "objectID": "index.html#workshop-description",
+    "href": "index.html#workshop-description",
+    "title": "IPMs: From field data collection to model construction and analysis",
+    "section": "Workshop description",
+    "text": "Workshop description\nIntegral projection models (IPMs) enable the study of population dynamics in organisms with complex population structure and are widely used to answer ecological and evolutionary questions. Like matrix population models, IPMs break the life cycle down into intuitive, biologically meaningful rates of growth, survival, reproduction, and recruitment. Unlike matrix models, IPMs allow the state variable(s) that predict the demographic rates that compose the life cycle to be continuous (e.g., size, weight) or a combination of continuous and discrete variables (e.g., age, stage). The demographic vital rates that compose the life cycle are estimated using a series of regression analyses (e.g., linear models, LMMs, GLMMs).\nThis workshop will guide participants through the process of demographic census design and the construction and analysis of IPMs. The RMBL field station will enable outdoor, field-based discussions of how to tailor IPMs to the life cycle of the study organism and strategies to overcome common data collection pitfalls. Indoors, these lessons will be used to guide model construction choices, culminating in the construction and analysis of an IPM in R using the package ipmr. This course will provide an introduction to stage structured population modeling, instruction on how to build IPMs, and what you can do with IPMs once they are constructed (e.g., estimate population growth rate, calculate sensitivities and elasticities, and calculate stage-specific survival and reproduction).\nIf time permits, we will also cover advanced topics selected based on a pre-course survey of the participants. Potential advanced topics include: propagating uncertainty, density- and frequency-dependence, incorporating environmentally-driven vital rates, or multiple state variables.\nPast workshop participants"
   },
   {
     "objectID": "content.html",
